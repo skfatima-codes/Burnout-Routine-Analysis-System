@@ -1,6 +1,5 @@
 # ================================
 # Burnout & Routine Analysis System
-# Research-style simulated dataset
 # ================================
 
 import pandas as pd
