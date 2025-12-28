@@ -1,6 +1,9 @@
 # ================================
-# Burnout & Routine Analysis System
-# ================================
+# RoutineMind-Burnout-Analysis
+#================================
+"""RoutineMind
+ A data-driven Python project that analyzes daily routines of working students and
+ professionals to identify burnout risk using behavioral analytics and visualizations."""
 
 import pandas as pd
 import matplotlib.pyplot as plt
