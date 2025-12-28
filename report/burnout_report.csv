@@ -1,0 +1,11 @@
+Name,Affiliation,Role,Work_Hours,Sleep_Hours,Stress_Level,Exercise_Hours,Screen_Time,Breaks_Per_Day,Burnout_Score,Burnout_Status
+Ali,University,Final Year CS Student,9,5,8,1,6,1,6.199999999999999,Overworked
+Sara,University,Research Assistant,6,7,4,2,3,3,3.25,Healthy
+Ahmed,IT Company,Junior Developer Intern,10,4,9,0,8,0,7.299999999999999,Burnout Risk
+Ayesha,University,Masters Student,7,6,6,1,5,2,4.650000000000001,Healthy
+Usama,Office,Data Entry Operator,8,8,5,2,4,2,4.1000000000000005,Healthy
+Fatima,IT Company,Software Tester,11,5,9,0,9,0,7.5,Burnout Risk
+Hassan,University,Undergraduate Student,5,7,3,3,2,4,2.45,Healthy
+Zara,Office,HR Intern,9,6,7,1,6,1,5.700000000000001,Overworked
+Bilal,University,Part-Time Teaching Assistant,8,5,8,1,7,1,6.0,Overworked
+Noor,University,Masters Research Scholar,7,6,5,2,4,3,4.15,Healthy
