@@ -1,5 +1,5 @@
 # ================================
-# RoutineMind-Burnout-Analysis
+# Burnout & Routine Analysis System
 #================================
 """RoutineMind
  A data-driven Python project that analyzes daily routines of working students and
