@@ -134,19 +134,11 @@ This project demonstrates how data analytics can be applied to:
 It reflects the **early stages of how wellness analytics tools are built** in industry.
 
 ---
-
-## 🔮 Future Improvements
-
-* Normalize data for fairer comparisons
-* Add personalized wellness recommendations
-* Integrate Google Forms for real data collection
-* Extend analysis with machine learning models
-
 ---
 
 ## 👤 Author
 
-**[Syeda Kaneez Fatima]**
+**Syeda Kaneez Fatima**
 Computer Science Student | Aspiring Data Scientist
 
 ---
